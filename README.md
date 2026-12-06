@@ -10,16 +10,32 @@ ng serve
 
 ## Localhost port
 
-http://localhost:4200
+<http://localhost:4200>
 
-## Create component
+## Create
+
+### Component
 
 ng generate component home --inline-template --skip-tests
 
-## Create an interface
+### Interface
 
 ng generate interface housinglocation
 
-## Create a service
+### Service
 
 ng generate service housing --skip-tests
+
+## JSON server
+
+### Configure
+
+npm install -g json-server
+
+### Run
+
+json-server --watch db.json
+
+### URL
+
+<http://localhost:3000/locations>
