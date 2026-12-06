@@ -11,3 +11,7 @@ ng serve
 ## Localhost port
 
 http://localhost:4200
+
+## Create component
+
+ng generate component home --inline-template --skip-tests
