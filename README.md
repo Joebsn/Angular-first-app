@@ -19,3 +19,7 @@ ng generate component home --inline-template --skip-tests
 ## Create an interface
 
 ng generate interface housinglocation
+
+## Create a service
+
+ng generate service housing --skip-tests
